@@ -4,7 +4,7 @@ Oferta: site por **R$ 297** (hospedagem e domínio do 1º ano inclusos) e renova
 
 ## Fluxo
 ```
-buscar-leads  →  gerar-site  →  (upload p/ Hostinger)  →  mensagens  →  conversa/venda  →  Pix confirmado  →  publicar no domínio
+buscar-leads  →  gerar-site  →  publicar --demos (Cloudflare)  →  mensagens  →  conversa/venda  →  Pix confirmado  →  publicar no domínio
    status: novo       demo                                 contatado → follow1 → arquivado          pago        entregue
 ```
 
