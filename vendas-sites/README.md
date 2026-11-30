@@ -1,6 +1,6 @@
 # Vendas de sites: pipeline automatizado
 
-Oferta: site por **R$ 297** (hospedagem e domínio do 1º ano inclusos) e renovação de **R$ 147/ano**. Hospedagem na Hostinger.
+Oferta: site por **R$ 297** (hospedagem e domínio do 1º ano inclusos) e renovação de **R$ 147/ano**. Hospedagem no Cloudflare Pages. Plano completo e ranking de cidades: [PLANO.md](PLANO.md).
 
 ## Fluxo
 ```
@@ -20,6 +20,17 @@ node scripts/gerar-site.mjs --previewBase https://preview.SEUDOMINIO.com.br
 # 3. Gerar a fila do dia (abertura + follow-ups no D+2 e D+5) com links wa.me
 node scripts/mensagens.mjs --limite 30 --assinatura "Seu Nome"
 node scripts/mensagens.mjs --enviado <placeId>   # marca como enviado
+
+# 0. Ranking de cidades por demanda
+node scripts/avaliar-cidades.mjs
+
+# 4. Publicar demos / site do cliente (CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID)
+node scripts/publicar.mjs --demos --projeto demos-sites
+node scripts/publicar.mjs --cliente <placeId> --dominio cliente.com.br
+
+# 5. Cobrança e confirmação (MP_ACCESS_TOKEN)
+node scripts/pagamentos.mjs --criar <placeId>
+node scripts/pagamentos.mjs --verificar
 ```
 
 - `nichos/*.json`: textos, cores e serviços de cada nicho (é só copiar um para criar outro).
@@ -27,7 +38,6 @@ node scripts/mensagens.mjs --enviado <placeId>   # marca como enviado
 - `leads/` e `dist/` ficam fora do git porque guardam dados de contato de terceiros (LGPD).
 
 ## Pendente
-- [ ] Chave da Google Places API
-- [ ] Domínio para os previews e acesso SSH/FTP da Hostinger (deploy automático do `dist/`)
-- [ ] Chave Pix ou cobrança via Mercado Pago/Asaas com webhook
+- [ ] Token da Cloudflare (Pages:Edit) + Account ID
+- [ ] Access token do Mercado Pago
 - [ ] Computador conectado com o WhatsApp Web logado (para o envio das mensagens)

@@ -14,7 +14,7 @@ const arquivo = path.join(raiz, "leads", "leads.json");
 const leads = JSON.parse(await readFile(arquivo, "utf8"));
 const agora = new Date();
 const dias = (iso) => (agora - new Date(iso)) / 864e5;
-const assinatura = args.assinatura ?? process.env.ASSINATURA ?? "[seu nome]";
+const assinatura = args.assinatura ?? process.env.ASSINATURA ?? "Kauan";
 
 if (args.enviado) {
   const l = leads.find((x) => x.id === args.enviado);

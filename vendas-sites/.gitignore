@@ -2,3 +2,4 @@ leads/*.json
 leads/fila-*.md
 dist/
 .env
+build/
