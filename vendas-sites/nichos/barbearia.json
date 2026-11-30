@@ -1,0 +1,16 @@
+{
+  "nicho": "barbearia",
+  "busca": "barbearia",
+  "cores": { "primaria": "#c9a227", "secundaria": "#1c1c1c", "texto": "#f2f2f2" },
+  "titulo": "Corte de respeito, do jeito que você gosta",
+  "subtitulo": "Cortes, barba e acabamento com profissionais que entendem de estilo.",
+  "cta": "Agendar horário",
+  "mensagemWhats": "Olá! Vi o site e quero agendar um horário.",
+  "servicos": [
+    { "nome": "Corte masculino", "desc": "Clássico, degradê ou social, do seu jeito." },
+    { "nome": "Barba", "desc": "Modelagem com toalha quente e navalha." },
+    { "nome": "Corte + barba", "desc": "O combo completo com preço especial." },
+    { "nome": "Sobrancelha e pigmentação", "desc": "Acabamento para um visual alinhado." }
+  ],
+  "diferenciais": ["Agendamento rápido pelo WhatsApp", "Ambiente confortável", "Profissionais experientes"]
+}

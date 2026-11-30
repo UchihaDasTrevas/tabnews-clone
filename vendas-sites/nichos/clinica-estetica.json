@@ -1,0 +1,16 @@
+{
+  "nicho": "clinica-estetica",
+  "busca": "clínica de estética",
+  "cores": { "primaria": "#b07d62", "secundaria": "#f6efe9", "texto": "#2b2320" },
+  "titulo": "Realce sua beleza com quem entende de cuidado",
+  "subtitulo": "Tratamentos estéticos faciais e corporais com profissionais qualificados e atendimento personalizado.",
+  "cta": "Agendar avaliação",
+  "mensagemWhats": "Olá! Vi o site e gostaria de agendar uma avaliação.",
+  "servicos": [
+    { "nome": "Limpeza de pele", "desc": "Remoção de impurezas e renovação da pele." },
+    { "nome": "Harmonização facial", "desc": "Procedimentos para realçar traços com naturalidade." },
+    { "nome": "Drenagem linfática", "desc": "Reduz inchaço e melhora a circulação." },
+    { "nome": "Depilação a laser", "desc": "Resultados duradouros com conforto." }
+  ],
+  "diferenciais": ["Profissionais certificados", "Ambiente acolhedor", "Avaliação personalizada"]
+}
